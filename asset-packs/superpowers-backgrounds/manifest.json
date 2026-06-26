@@ -1,0 +1,3994 @@
+{
+  "schemaVersion": 2,
+  "id": "superpowers-backgrounds",
+  "packageName": "@beatcru-assets/superpowers-backgrounds",
+  "title": "Superpowers Backgrounds Asset Pack",
+  "author": "Sparklin Labs / Pixel-boy",
+  "license": "CC0-1.0",
+  "coverAssetId": "preview.png",
+  "coverPath": "assets/preview.png",
+  "assetCount": 148,
+  "totalBytes": 792234,
+  "categories": {
+    "background": 147,
+    "documentation": 1
+  },
+  "roles": {
+    "parallax-layer": 147,
+    "notes": 1
+  },
+  "files": [
+    {
+      "id": "backgrounds.1.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/1.png",
+      "bytes": 6460,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.10.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "10",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/10.png",
+      "bytes": 4472,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.11.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "11",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/11.png",
+      "bytes": 4370,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.12.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "12",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/12.png",
+      "bytes": 5966,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.13.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "13",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/13.png",
+      "bytes": 8070,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.14.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "14",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/14.png",
+      "bytes": 5954,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.15.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "15",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/15.png",
+      "bytes": 5794,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.16.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "16",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/16.png",
+      "bytes": 4903,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.17.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "17",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/17.png",
+      "bytes": 4976,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.18.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "18",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/18.png",
+      "bytes": 5151,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.19.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "19",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/19.png",
+      "bytes": 4661,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.2.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/2.png",
+      "bytes": 5461,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.20.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "20",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/20.png",
+      "bytes": 5352,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.21.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "21",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/21.png",
+      "bytes": 4750,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.22.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "22",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/22.png",
+      "bytes": 5323,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.23.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "23",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/23.png",
+      "bytes": 5683,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.24.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "24",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/24.png",
+      "bytes": 6131,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.25.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "25",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/25.png",
+      "bytes": 5858,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.26.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "26",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/26.png",
+      "bytes": 4880,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.27.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "27",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/27.png",
+      "bytes": 6120,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.28.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "28",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/28.png",
+      "bytes": 5620,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.29.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "29",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/29.png",
+      "bytes": 6078,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.3.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/3.png",
+      "bytes": 3690,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.30.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "30",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/30.png",
+      "bytes": 5304,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.31.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "31",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/31.png",
+      "bytes": 5616,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.32.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "32",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/32.png",
+      "bytes": 4925,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.33.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "33",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/33.png",
+      "bytes": 5592,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.34.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "34",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/34.png",
+      "bytes": 4210,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.35.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "35",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/35.png",
+      "bytes": 5026,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.36.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "36",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/36.png",
+      "bytes": 4766,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.37.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "37",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/37.png",
+      "bytes": 5911,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.38.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "38",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/38.png",
+      "bytes": 5351,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.39.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "39",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/39.png",
+      "bytes": 6959,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.4.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/4.png",
+      "bytes": 4949,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.40.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "40",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/40.png",
+      "bytes": 5317,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.41.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "41",
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/41.png",
+      "bytes": 5038,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.5.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/5.png",
+      "bytes": 5252,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.6.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/6.png",
+      "bytes": 6839,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.7.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/7.png",
+      "bytes": 5102,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.8.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/8.png",
+      "bytes": 4893,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "backgrounds.9.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "backgrounds",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/backgrounds/9.png",
+      "bytes": 4132,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.1.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/1.png",
+      "bytes": 3746,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.10.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "10",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/10.png",
+      "bytes": 3207,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.100.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "100",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/100.png",
+      "bytes": 4934,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.101.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "101",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/101.png",
+      "bytes": 3683,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.102.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "102",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/102.png",
+      "bytes": 4162,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.103.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "103",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/103.png",
+      "bytes": 3881,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.104.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "104",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/104.png",
+      "bytes": 3992,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.105.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "105",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/105.png",
+      "bytes": 3312,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.11.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "11",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/11.png",
+      "bytes": 3235,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.12.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "12",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/12.png",
+      "bytes": 3756,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.13.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "13",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/13.png",
+      "bytes": 4444,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.14.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "14",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/14.png",
+      "bytes": 3768,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.15.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "15",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/15.png",
+      "bytes": 6553,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.16.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "16",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/16.png",
+      "bytes": 3560,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.17.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "17",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/17.png",
+      "bytes": 4224,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.18.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "18",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/18.png",
+      "bytes": 4861,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.19.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "19",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/19.png",
+      "bytes": 3762,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.2.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/2.png",
+      "bytes": 3930,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.20.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "20",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/20.png",
+      "bytes": 3507,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.21.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "21",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/21.png",
+      "bytes": 3705,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.22.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "22",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/22.png",
+      "bytes": 4360,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.23.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "23",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/23.png",
+      "bytes": 4110,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.24.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "24",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/24.png",
+      "bytes": 3407,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.25.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "25",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/25.png",
+      "bytes": 3288,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.26.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "26",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/26.png",
+      "bytes": 3590,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.27.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "27",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/27.png",
+      "bytes": 3482,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.28.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "28",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/28.png",
+      "bytes": 3391,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.29.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "29",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/29.png",
+      "bytes": 3750,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.3.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/3.png",
+      "bytes": 6018,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.30.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "30",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/30.png",
+      "bytes": 3763,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.31.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "31",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/31.png",
+      "bytes": 3659,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.32.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "32",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/32.png",
+      "bytes": 3203,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.33.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "33",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/33.png",
+      "bytes": 5306,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.34.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "34",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/34.png",
+      "bytes": 4463,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.35.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "35",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/35.png",
+      "bytes": 5995,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.36.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "36",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/36.png",
+      "bytes": 7224,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.37.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "37",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/37.png",
+      "bytes": 3996,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.38.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "38",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/38.png",
+      "bytes": 5472,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.39.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "39",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/39.png",
+      "bytes": 3983,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.4.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/4.png",
+      "bytes": 3589,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.40.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "40",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/40.png",
+      "bytes": 3278,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.41.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "41",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/41.png",
+      "bytes": 4357,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.42.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "42",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/42.png",
+      "bytes": 3716,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.43.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "43",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/43.png",
+      "bytes": 3577,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.44.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "44",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/44.png",
+      "bytes": 3778,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.45.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "45",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/45.png",
+      "bytes": 4158,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.46.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "46",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/46.png",
+      "bytes": 3432,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.47.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "47",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/47.png",
+      "bytes": 3480,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.48.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "48",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/48.png",
+      "bytes": 3438,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.49.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "49",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/49.png",
+      "bytes": 3474,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.5.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/5.png",
+      "bytes": 4151,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.50.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "50",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/50.png",
+      "bytes": 3329,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.51.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "51",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/51.png",
+      "bytes": 4130,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.52.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "52",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/52.png",
+      "bytes": 3345,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.53.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "53",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/53.png",
+      "bytes": 4385,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.54.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "54",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/54.png",
+      "bytes": 4479,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.55.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "55",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/55.png",
+      "bytes": 3615,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.56.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "56",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/56.png",
+      "bytes": 4277,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.57.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "57",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/57.png",
+      "bytes": 3449,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.58.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "58",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/58.png",
+      "bytes": 4199,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.59.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "59",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/59.png",
+      "bytes": 3543,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.6.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/6.png",
+      "bytes": 4049,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.60.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "60",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/60.png",
+      "bytes": 3755,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.61.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "61",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/61.png",
+      "bytes": 4164,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.62.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "62",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/62.png",
+      "bytes": 4281,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.63.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "63",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/63.png",
+      "bytes": 3635,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.64.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "64",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/64.png",
+      "bytes": 5946,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.65.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "65",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/65.png",
+      "bytes": 4130,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.66.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "66",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/66.png",
+      "bytes": 5766,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.67.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "67",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/67.png",
+      "bytes": 4052,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.68.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "68",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/68.png",
+      "bytes": 3388,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.69.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "69",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/69.png",
+      "bytes": 4194,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.7.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/7.png",
+      "bytes": 3701,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.70.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "70",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/70.png",
+      "bytes": 3755,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.71.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "71",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/71.png",
+      "bytes": 3344,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.72.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "72",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/72.png",
+      "bytes": 5456,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.73.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "73",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/73.png",
+      "bytes": 4166,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.74.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "74",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/74.png",
+      "bytes": 3269,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.75.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "75",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/75.png",
+      "bytes": 4127,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.76.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "76",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/76.png",
+      "bytes": 4494,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.77.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "77",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/77.png",
+      "bytes": 5839,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.78.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "78",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/78.png",
+      "bytes": 4416,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.79.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "79",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/79.png",
+      "bytes": 3729,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.8.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/8.png",
+      "bytes": 3295,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.80.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "80",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/80.png",
+      "bytes": 4992,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.81.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "81",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/81.png",
+      "bytes": 4552,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.82.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "82",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/82.png",
+      "bytes": 3450,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.83.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "83",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/83.png",
+      "bytes": 5008,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.84.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "84",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/84.png",
+      "bytes": 3898,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.85.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "85",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/85.png",
+      "bytes": 3458,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.86.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "86",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/86.png",
+      "bytes": 3849,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.87.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "87",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/87.png",
+      "bytes": 3309,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.88.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "88",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/88.png",
+      "bytes": 3935,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.89.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "89",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/89.png",
+      "bytes": 4192,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.9.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/9.png",
+      "bytes": 3331,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.90.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "90",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/90.png",
+      "bytes": 3330,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.91.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "91",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/91.png",
+      "bytes": 3342,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.92.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "92",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/92.png",
+      "bytes": 4814,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.93.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "93",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/93.png",
+      "bytes": 3747,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.94.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "94",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/94.png",
+      "bytes": 4820,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.95.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "95",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/95.png",
+      "bytes": 3552,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.96.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "96",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/96.png",
+      "bytes": 4461,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.97.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "97",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/97.png",
+      "bytes": 3581,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.98.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "98",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/98.png",
+      "bytes": 5968,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "layers.99.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "99",
+        "background",
+        "image",
+        "layers",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/layers/99.png",
+      "bytes": 5292,
+      "dimensions": {
+        "width": 137,
+        "height": 89
+      }
+    },
+    {
+      "id": "preview.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "image",
+        "parallax-layer",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/preview.png",
+      "bytes": 141349,
+      "dimensions": {
+        "width": 732,
+        "height": 509
+      }
+    },
+    {
+      "id": "readme.md",
+      "kind": "document",
+      "category": "documentation",
+      "role": "notes",
+      "tags": [
+        "document",
+        "documentation",
+        "notes",
+        "readme"
+      ],
+      "rules": {
+        "usableInRuntime": false,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/README.md",
+      "bytes": 287
+    }
+  ]
+}

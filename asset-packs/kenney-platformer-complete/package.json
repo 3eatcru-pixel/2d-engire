@@ -1,0 +1,20 @@
+{
+  "name": "@beatcru-assets/kenney-platformer-complete",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Kenney Platformer Art Complete Pack packaged for BeatCru Engine.",
+  "license": "CC0-1.0",
+  "files": [
+    "assets",
+    "manifest.json",
+    "README.md"
+  ],
+  "exports": {
+    "./manifest": "./manifest.json"
+  },
+  "beatcru": {
+    "assetPack": true,
+    "manifest": "manifest.json"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@beatcru/editor",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Angular-based visual editor shell for BeatCru Engine."
+}

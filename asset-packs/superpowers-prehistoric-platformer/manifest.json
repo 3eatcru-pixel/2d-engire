@@ -1,0 +1,6047 @@
+{
+  "schemaVersion": 2,
+  "id": "superpowers-prehistoric-platformer",
+  "packageName": "@beatcru-assets/superpowers-prehistoric-platformer",
+  "title": "Superpowers Prehistoric Platformer Asset Pack",
+  "author": "Sparklin Labs / Pixel-boy",
+  "license": "CC0-1.0",
+  "coverAssetId": "preview.part.1.png",
+  "coverPath": "assets/preview-part-1.png",
+  "assetCount": 225,
+  "totalBytes": 9656690,
+  "categories": {
+    "background": 2,
+    "sprite": 113,
+    "preview": 30,
+    "tileset": 1,
+    "character": 18,
+    "ui": 14,
+    "effect": 25,
+    "item": 1,
+    "enemy": 1,
+    "music": 7,
+    "documentation": 1,
+    "sound": 12
+  },
+  "roles": {
+    "parallax-layer": 2,
+    "animation-preview": 10,
+    "sprite": 112,
+    "cover-candidate": 30,
+    "solid-tile": 1,
+    "playable-sprite": 9,
+    "ui-element": 14,
+    "particle": 25,
+    "collectible-or-prop": 1,
+    "enemy-sprite": 1,
+    "music-track": 7,
+    "notes": 1,
+    "sound-effect": 12
+  },
+  "files": [
+    {
+      "id": "background.elements.background.1.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/background-1.png",
+      "bytes": 17551,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.background.2.png",
+      "kind": "image",
+      "category": "background",
+      "role": "parallax-layer",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "parallax-layer"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "background",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/background-2.png",
+      "bytes": 38554,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.bumper.gif",
+      "kind": "image",
+      "category": "sprite",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "background",
+        "bumper",
+        "elements",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/bumper.gif",
+      "bytes": 2238,
+      "dimensions": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "id": "background.elements.bumper.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "bumper",
+        "elements",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/background-elements/bumper.png",
+      "bytes": 4061,
+      "dimensions": {
+        "width": 320,
+        "height": 26
+      }
+    },
+    {
+      "id": "background.elements.cloud.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "cloud",
+        "elements",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/cloud-1.png",
+      "bytes": 11352,
+      "dimensions": {
+        "width": 800,
+        "height": 421
+      }
+    },
+    {
+      "id": "background.elements.fire.meat.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "background",
+        "cover-candidate",
+        "elements",
+        "fire",
+        "image",
+        "meat",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/fire-meat-preview.gif",
+      "bytes": 3383,
+      "dimensions": {
+        "width": 119,
+        "height": 74
+      }
+    },
+    {
+      "id": "background.elements.fire.meat.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "fire",
+        "image",
+        "meat",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/background-elements/fire-meat.png",
+      "bytes": 4981,
+      "dimensions": {
+        "width": 336,
+        "height": 55
+      }
+    },
+    {
+      "id": "background.elements.fire.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "fire",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/background-elements/fire.png",
+      "bytes": 3363,
+      "dimensions": {
+        "width": 83,
+        "height": 32
+      }
+    },
+    {
+      "id": "background.elements.forest.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "forest",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/forest-1.png",
+      "bytes": 29719,
+      "dimensions": {
+        "width": 800,
+        "height": 373
+      }
+    },
+    {
+      "id": "background.elements.fragile.block.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "background",
+        "block",
+        "cover-candidate",
+        "elements",
+        "fragile",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/fragile-block-preview.gif",
+      "bytes": 2615,
+      "dimensions": {
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "background.elements.fragile.block.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "block",
+        "elements",
+        "fragile",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/background-elements/fragile-block.png",
+      "bytes": 4693,
+      "dimensions": {
+        "width": 360,
+        "height": 44
+      }
+    },
+    {
+      "id": "background.elements.grass.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "grass",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/grass-1.png",
+      "bytes": 11893,
+      "dimensions": {
+        "width": 800,
+        "height": 280
+      }
+    },
+    {
+      "id": "background.elements.grass.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "grass",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/grass-2.png",
+      "bytes": 8882,
+      "dimensions": {
+        "width": 800,
+        "height": 337
+      }
+    },
+    {
+      "id": "background.elements.island.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "island",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/island-1.png",
+      "bytes": 7179,
+      "dimensions": {
+        "width": 689,
+        "height": 112
+      }
+    },
+    {
+      "id": "background.elements.mountain.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "mountain",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/mountain-1.png",
+      "bytes": 11367,
+      "dimensions": {
+        "width": 800,
+        "height": 487
+      }
+    },
+    {
+      "id": "background.elements.mountain.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "mountain",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/mountain-2.png",
+      "bytes": 14827,
+      "dimensions": {
+        "width": 800,
+        "height": 450
+      }
+    },
+    {
+      "id": "background.elements.mountain.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "mountain",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/mountain-3.png",
+      "bytes": 6187,
+      "dimensions": {
+        "width": 800,
+        "height": 481
+      }
+    },
+    {
+      "id": "background.elements.rock.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "rock",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/rock-1.png",
+      "bytes": 10010,
+      "dimensions": {
+        "width": 240,
+        "height": 240
+      }
+    },
+    {
+      "id": "background.elements.rock.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "rock",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/rock-2.png",
+      "bytes": 18387,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.rock.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "rock",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/rock-3.png",
+      "bytes": 9936,
+      "dimensions": {
+        "width": 800,
+        "height": 163
+      }
+    },
+    {
+      "id": "background.elements.sea.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "sea",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/sea-1.png",
+      "bytes": 5325,
+      "dimensions": {
+        "width": 800,
+        "height": 215
+      }
+    },
+    {
+      "id": "background.elements.sky.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "sky",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/sky-1.png",
+      "bytes": 13656,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.sky.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "sky",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/sky-2.png",
+      "bytes": 13201,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.sky.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "sky",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/sky-3.png",
+      "bytes": 7510,
+      "dimensions": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "id": "background.elements.tileset.1.png",
+      "kind": "image",
+      "category": "tileset",
+      "role": "solid-tile",
+      "tags": [
+        "background",
+        "elements",
+        "image",
+        "solid-tile",
+        "tileset"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "solid",
+        "renderLayer": "terrain",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/background-elements/tileset-1.png",
+      "bytes": 104929,
+      "dimensions": {
+        "width": 928,
+        "height": 560
+      }
+    },
+    {
+      "id": "characters.npc.blacksmith.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "blacksmith",
+        "characters",
+        "cover-candidate",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/blacksmith-preview.gif",
+      "bytes": 8508,
+      "dimensions": {
+        "width": 138,
+        "height": 114
+      }
+    },
+    {
+      "id": "characters.npc.blacksmith.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "blacksmith",
+        "characters",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/blacksmith.png",
+      "bytes": 16066,
+      "dimensions": {
+        "width": 756,
+        "height": 264
+      }
+    },
+    {
+      "id": "characters.npc.boy.1.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "boy",
+        "characters",
+        "cover-candidate",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-1-preview.gif",
+      "bytes": 2256,
+      "dimensions": {
+        "width": 65,
+        "height": 74
+      }
+    },
+    {
+      "id": "characters.npc.boy.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "boy",
+        "characters",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-1.png",
+      "bytes": 1706,
+      "dimensions": {
+        "width": 264,
+        "height": 64
+      }
+    },
+    {
+      "id": "characters.npc.boy.2.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "boy",
+        "characters",
+        "cover-candidate",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-2-preview.gif",
+      "bytes": 2576,
+      "dimensions": {
+        "width": 174,
+        "height": 154
+      }
+    },
+    {
+      "id": "characters.npc.boy.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "boy",
+        "characters",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-2.png",
+      "bytes": 1829,
+      "dimensions": {
+        "width": 235,
+        "height": 64
+      }
+    },
+    {
+      "id": "characters.npc.boy.3.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "boy",
+        "characters",
+        "cover-candidate",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-3-preview.gif",
+      "bytes": 2350,
+      "dimensions": {
+        "width": 131,
+        "height": 106
+      }
+    },
+    {
+      "id": "characters.npc.boy.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "boy",
+        "characters",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/boy-3.png",
+      "bytes": 1735,
+      "dimensions": {
+        "width": 240,
+        "height": 63
+      }
+    },
+    {
+      "id": "characters.npc.dragon.man.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "dragon",
+        "image",
+        "man",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/dragon-man-preview.gif",
+      "bytes": 5215,
+      "dimensions": {
+        "width": 120,
+        "height": 111
+      }
+    },
+    {
+      "id": "characters.npc.dragon.man.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "dragon",
+        "image",
+        "man",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/dragon-man.png",
+      "bytes": 8683,
+      "dimensions": {
+        "width": 290,
+        "height": 134
+      }
+    },
+    {
+      "id": "characters.npc.girl.1.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "girl",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/girl-1-preview.gif",
+      "bytes": 6678,
+      "dimensions": {
+        "width": 90,
+        "height": 96
+      }
+    },
+    {
+      "id": "characters.npc.girl.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "girl",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/girl-1.png",
+      "bytes": 4065,
+      "dimensions": {
+        "width": 649,
+        "height": 64
+      }
+    },
+    {
+      "id": "characters.npc.girl.2.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "girl",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/girl-2-preview.gif",
+      "bytes": 4280,
+      "dimensions": {
+        "width": 90,
+        "height": 90
+      }
+    },
+    {
+      "id": "characters.npc.girl.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "girl",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/girl-2.png",
+      "bytes": 2617,
+      "dimensions": {
+        "width": 590,
+        "height": 57
+      }
+    },
+    {
+      "id": "characters.npc.hunter.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "hunter",
+        "image",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/hunter-preview.gif",
+      "bytes": 2677,
+      "dimensions": {
+        "width": 152,
+        "height": 143
+      }
+    },
+    {
+      "id": "characters.npc.hunter.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "hunter",
+        "image",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/hunter.png",
+      "bytes": 2122,
+      "dimensions": {
+        "width": 426,
+        "height": 57
+      }
+    },
+    {
+      "id": "characters.npc.little.boy.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "boy",
+        "characters",
+        "cover-candidate",
+        "image",
+        "little",
+        "npc",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/little-boy-preview.gif",
+      "bytes": 2770,
+      "dimensions": {
+        "width": 125,
+        "height": 110
+      }
+    },
+    {
+      "id": "characters.npc.little.boy.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "boy",
+        "characters",
+        "image",
+        "little",
+        "npc",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/little-boy.png",
+      "bytes": 6430,
+      "dimensions": {
+        "width": 483,
+        "height": 104
+      }
+    },
+    {
+      "id": "characters.npc.old.man.1.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "image",
+        "man",
+        "npc",
+        "old",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/old-man-1-preview.gif",
+      "bytes": 2782,
+      "dimensions": {
+        "width": 174,
+        "height": 174
+      }
+    },
+    {
+      "id": "characters.npc.old.man.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "image",
+        "man",
+        "npc",
+        "old",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/old-man.png",
+      "bytes": 2157,
+      "dimensions": {
+        "width": 295,
+        "height": 66
+      }
+    },
+    {
+      "id": "characters.npc.warrior.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "characters",
+        "cover-candidate",
+        "image",
+        "npc",
+        "preview",
+        "warrior"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/npc/warrior-preview.gif",
+      "bytes": 3464,
+      "dimensions": {
+        "width": 119,
+        "height": 109
+      }
+    },
+    {
+      "id": "characters.npc.warrior.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "characters",
+        "image",
+        "npc",
+        "sprite",
+        "warrior"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/npc/warrior.png",
+      "bytes": 2744,
+      "dimensions": {
+        "width": 420,
+        "height": 65
+      }
+    },
+    {
+      "id": "characters.playable.all.characters.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "all",
+        "character",
+        "characters",
+        "image",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/playable/all-characters.png",
+      "bytes": 11477,
+      "dimensions": {
+        "width": 547,
+        "height": 119
+      }
+    },
+    {
+      "id": "characters.playable.caverman.2.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "caverman",
+        "character",
+        "characters",
+        "image",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/caverman-2.png",
+      "bytes": 24143,
+      "dimensions": {
+        "width": 582,
+        "height": 497
+      }
+    },
+    {
+      "id": "characters.playable.caverman.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "caverman",
+        "character",
+        "characters",
+        "image",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/playable/caverman.png",
+      "bytes": 23951,
+      "dimensions": {
+        "width": 582,
+        "height": 497
+      }
+    },
+    {
+      "id": "characters.playable.egg.shell.2.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "egg",
+        "image",
+        "playable",
+        "playable-sprite",
+        "shell"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/egg-shell-2.png",
+      "bytes": 27987,
+      "dimensions": {
+        "width": 642,
+        "height": 497
+      }
+    },
+    {
+      "id": "characters.playable.egg.shell.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "egg",
+        "image",
+        "playable",
+        "playable-sprite",
+        "shell"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/playable/egg-shell.png",
+      "bytes": 27491,
+      "dimensions": {
+        "width": 642,
+        "height": 497
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.1.idle.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "idle",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/1-idle.gif",
+      "bytes": 3506,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.2.walk.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "image",
+        "playable",
+        "walk"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/2-walk.gif",
+      "bytes": 3570,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.3.jump.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "image",
+        "jump",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/3-jump.gif",
+      "bytes": 1809,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.4.fall.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "fall",
+        "gif",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/4-fall.gif",
+      "bytes": 1787,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.5.roll.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "image",
+        "playable",
+        "roll"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/5-roll.gif",
+      "bytes": 2952,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.6.attack.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "attack",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/6-attack.gif",
+      "bytes": 3032,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.7.hit.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "example",
+        "gif",
+        "hit",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/7-hit.gif",
+      "bytes": 1946,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.8.death.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "death",
+        "example",
+        "gif",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/8-death.gif",
+      "bytes": 3124,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.gif.example.9.climb.gif",
+      "kind": "image",
+      "category": "character",
+      "role": "animation-preview",
+      "tags": [
+        "animation-preview",
+        "character",
+        "characters",
+        "climb",
+        "example",
+        "gif",
+        "image",
+        "playable"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/gif-example/9-climb.gif",
+      "bytes": 2317,
+      "dimensions": {
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "id": "characters.playable.girl.2.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "girl",
+        "image",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/girl-2.png",
+      "bytes": 30633,
+      "dimensions": {
+        "width": 594,
+        "height": 518
+      }
+    },
+    {
+      "id": "characters.playable.girl.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "girl",
+        "image",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/playable/girl.png",
+      "bytes": 29554,
+      "dimensions": {
+        "width": 594,
+        "height": 518
+      }
+    },
+    {
+      "id": "characters.playable.lion.2.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "image",
+        "lion",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/characters/playable/lion-2.png",
+      "bytes": 35769,
+      "dimensions": {
+        "width": 720,
+        "height": 581
+      }
+    },
+    {
+      "id": "characters.playable.lion.png",
+      "kind": "image",
+      "category": "character",
+      "role": "playable-sprite",
+      "tags": [
+        "character",
+        "characters",
+        "image",
+        "lion",
+        "playable",
+        "playable-sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/characters/playable/lion.png",
+      "bytes": 34338,
+      "dimensions": {
+        "width": 720,
+        "height": 581
+      }
+    },
+    {
+      "id": "font.20x20.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "20x20",
+        "font",
+        "image",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/font-20x20.png",
+      "bytes": 6532,
+      "dimensions": {
+        "width": 300,
+        "height": 160
+      }
+    },
+    {
+      "id": "font.number.40x40.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "40x40",
+        "font",
+        "image",
+        "number",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/font-number-40x40.png",
+      "bytes": 4774,
+      "dimensions": {
+        "width": 400,
+        "height": 40
+      }
+    },
+    {
+      "id": "fx.effects.1.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "effects",
+        "fx",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/1-preview.gif",
+      "bytes": 688,
+      "dimensions": {
+        "width": 84,
+        "height": 84
+      }
+    },
+    {
+      "id": "fx.effects.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/1.png",
+      "bytes": 673,
+      "dimensions": {
+        "width": 132,
+        "height": 65
+      }
+    },
+    {
+      "id": "fx.effects.2.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "effects",
+        "fx",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/2-preview.gif",
+      "bytes": 2253,
+      "dimensions": {
+        "width": 84,
+        "height": 84
+      }
+    },
+    {
+      "id": "fx.effects.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/2.png",
+      "bytes": 2857,
+      "dimensions": {
+        "width": 513,
+        "height": 56
+      }
+    },
+    {
+      "id": "fx.effects.3.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "effects",
+        "fx",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/3-preview.gif",
+      "bytes": 635,
+      "dimensions": {
+        "width": 84,
+        "height": 84
+      }
+    },
+    {
+      "id": "fx.effects.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/3.png",
+      "bytes": 706,
+      "dimensions": {
+        "width": 225,
+        "height": 41
+      }
+    },
+    {
+      "id": "fx.effects.4.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "effects",
+        "fx",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/4-preview.gif",
+      "bytes": 1178,
+      "dimensions": {
+        "width": 84,
+        "height": 84
+      }
+    },
+    {
+      "id": "fx.effects.4.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/4.png",
+      "bytes": 1455,
+      "dimensions": {
+        "width": 300,
+        "height": 52
+      }
+    },
+    {
+      "id": "fx.effects.smoke.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "smoke",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/fx/effects/smoke.png",
+      "bytes": 3372,
+      "dimensions": {
+        "width": 41,
+        "height": 38
+      }
+    },
+    {
+      "id": "fx.effects.water.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "effects",
+        "fx",
+        "image",
+        "preview",
+        "water"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/effects/water-preview.gif",
+      "bytes": 359,
+      "dimensions": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "fx.effects.water.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "effects",
+        "fx",
+        "image",
+        "sprite",
+        "water"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/fx/effects/water.png",
+      "bytes": 264,
+      "dimensions": {
+        "width": 192,
+        "height": 9
+      }
+    },
+    {
+      "id": "fx.particles.leaf.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "leaf",
+        "particle",
+        "particles"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/leaf-1.png",
+      "bytes": 2891,
+      "dimensions": {
+        "width": 9,
+        "height": 14
+      }
+    },
+    {
+      "id": "fx.particles.leaf.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "leaf",
+        "particle",
+        "particles"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/leaf-2.png",
+      "bytes": 2972,
+      "dimensions": {
+        "width": 17,
+        "height": 14
+      }
+    },
+    {
+      "id": "fx.particles.leaf.3.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "leaf",
+        "particle",
+        "particles"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/leaf-3.png",
+      "bytes": 2866,
+      "dimensions": {
+        "width": 10,
+        "height": 7
+      }
+    },
+    {
+      "id": "fx.particles.leaf.4.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "leaf",
+        "particle",
+        "particles"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/leaf-4.png",
+      "bytes": 2872,
+      "dimensions": {
+        "width": 14,
+        "height": 8
+      }
+    },
+    {
+      "id": "fx.particles.rain.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rain"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rain-1.png",
+      "bytes": 2822,
+      "dimensions": {
+        "width": 5,
+        "height": 15
+      }
+    },
+    {
+      "id": "fx.particles.rain.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rain"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rain-2.png",
+      "bytes": 2831,
+      "dimensions": {
+        "width": 7,
+        "height": 13
+      }
+    },
+    {
+      "id": "fx.particles.rock.particle.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rock"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rock-particle-1.png",
+      "bytes": 2905,
+      "dimensions": {
+        "width": 11,
+        "height": 10
+      }
+    },
+    {
+      "id": "fx.particles.rock.particle.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rock"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rock-particle-2.png",
+      "bytes": 2863,
+      "dimensions": {
+        "width": 7,
+        "height": 7
+      }
+    },
+    {
+      "id": "fx.particles.rock.particle.3.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rock"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rock-particle-3.png",
+      "bytes": 2949,
+      "dimensions": {
+        "width": 13,
+        "height": 13
+      }
+    },
+    {
+      "id": "fx.particles.rock.particle.4.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "rock"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/rock-particle-4.png",
+      "bytes": 2911,
+      "dimensions": {
+        "width": 10,
+        "height": 8
+      }
+    },
+    {
+      "id": "fx.particles.smoke.particle.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "smoke"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/smoke-particle-1.png",
+      "bytes": 2859,
+      "dimensions": {
+        "width": 12,
+        "height": 11
+      }
+    },
+    {
+      "id": "fx.particles.smoke.particle.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "smoke"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/smoke-particle-2.png",
+      "bytes": 2877,
+      "dimensions": {
+        "width": 12,
+        "height": 11
+      }
+    },
+    {
+      "id": "fx.particles.smoke.particle.3.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "smoke"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/smoke-particle-3.png",
+      "bytes": 2849,
+      "dimensions": {
+        "width": 13,
+        "height": 11
+      }
+    },
+    {
+      "id": "fx.particles.smoke.particle.4.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "smoke"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/smoke-particle-4.png",
+      "bytes": 2987,
+      "dimensions": {
+        "width": 26,
+        "height": 25
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-1.png",
+      "bytes": 2861,
+      "dimensions": {
+        "width": 9,
+        "height": 9
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-2.png",
+      "bytes": 2816,
+      "dimensions": {
+        "width": 5,
+        "height": 5
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.3.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-3.png",
+      "bytes": 2830,
+      "dimensions": {
+        "width": 9,
+        "height": 9
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.4.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-4.png",
+      "bytes": 2836,
+      "dimensions": {
+        "width": 7,
+        "height": 7
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.5.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-5.png",
+      "bytes": 2989,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "id": "fx.particles.snow.particle.6.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "snow"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/snow-particle-6.png",
+      "bytes": 3022,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "id": "fx.particles.wood.particle.1.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/wood-particle-1.png",
+      "bytes": 2966,
+      "dimensions": {
+        "width": 15,
+        "height": 13
+      }
+    },
+    {
+      "id": "fx.particles.wood.particle.2.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/wood-particle-2.png",
+      "bytes": 2885,
+      "dimensions": {
+        "width": 11,
+        "height": 14
+      }
+    },
+    {
+      "id": "fx.particles.wood.particle.3.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/wood-particle-3.png",
+      "bytes": 2826,
+      "dimensions": {
+        "width": 7,
+        "height": 7
+      }
+    },
+    {
+      "id": "fx.particles.wood.particle.4.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/wood-particle-4.png",
+      "bytes": 2842,
+      "dimensions": {
+        "width": 11,
+        "height": 6
+      }
+    },
+    {
+      "id": "fx.particles.wood.particle.5.png",
+      "kind": "image",
+      "category": "effect",
+      "role": "particle",
+      "tags": [
+        "effect",
+        "fx",
+        "image",
+        "particle",
+        "particles",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "effects",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/fx/particles/wood-particle-5.png",
+      "bytes": 2848,
+      "dimensions": {
+        "width": 9,
+        "height": 11
+      }
+    },
+    {
+      "id": "hud.bar.end.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "bar",
+        "end",
+        "hud",
+        "image",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/bar-end.png",
+      "bytes": 2830,
+      "dimensions": {
+        "width": 3,
+        "height": 18
+      }
+    },
+    {
+      "id": "hud.bar.middle.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "bar",
+        "hud",
+        "image",
+        "middle",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/bar-middle.png",
+      "bytes": 2815,
+      "dimensions": {
+        "width": 4,
+        "height": 18
+      }
+    },
+    {
+      "id": "hud.bar.start.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "bar",
+        "hud",
+        "image",
+        "start",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/bar-start.png",
+      "bytes": 2812,
+      "dimensions": {
+        "width": 3,
+        "height": 18
+      }
+    },
+    {
+      "id": "hud.health.bar.backgound.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "backgound",
+        "bar",
+        "health",
+        "hud",
+        "image",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/health-bar-backgound.png",
+      "bytes": 2855,
+      "dimensions": {
+        "width": 128,
+        "height": 18
+      }
+    },
+    {
+      "id": "hud.health.bar.preview.png",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "bar",
+        "cover-candidate",
+        "health",
+        "hud",
+        "image",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/health-bar-preview.png",
+      "bytes": 3822,
+      "dimensions": {
+        "width": 152,
+        "height": 82
+      }
+    },
+    {
+      "id": "hud.health.bar.top.1.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "bar",
+        "health",
+        "hud",
+        "image",
+        "top",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/hud/health-bar-top-1.png",
+      "bytes": 3190,
+      "dimensions": {
+        "width": 148,
+        "height": 32
+      }
+    },
+    {
+      "id": "hud.health.bar.top.2.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "bar",
+        "health",
+        "hud",
+        "image",
+        "top",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/hud/health-bar-top-2.png",
+      "bytes": 3265,
+      "dimensions": {
+        "width": 152,
+        "height": 37
+      }
+    },
+    {
+      "id": "hud.inventory.case.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "case",
+        "hud",
+        "image",
+        "inventory",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/inventory-case.png",
+      "bytes": 3082,
+      "dimensions": {
+        "width": 49,
+        "height": 53
+      }
+    },
+    {
+      "id": "hud.inventory.example.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "example",
+        "hud",
+        "image",
+        "inventory",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/inventory-example.png",
+      "bytes": 4533,
+      "dimensions": {
+        "width": 276,
+        "height": 64
+      }
+    },
+    {
+      "id": "hud.inventory.left.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "hud",
+        "image",
+        "inventory",
+        "left",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/inventory-left.png",
+      "bytes": 3137,
+      "dimensions": {
+        "width": 16,
+        "height": 64
+      }
+    },
+    {
+      "id": "hud.inventory.middle.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "hud",
+        "image",
+        "inventory",
+        "middle",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/inventory-middle.png",
+      "bytes": 3052,
+      "dimensions": {
+        "width": 64,
+        "height": 64
+      }
+    },
+    {
+      "id": "hud.inventory.right.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "hud",
+        "image",
+        "inventory",
+        "right",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/hud/inventory-right.png",
+      "bytes": 3161,
+      "dimensions": {
+        "width": 16,
+        "height": 64
+      }
+    },
+    {
+      "id": "items.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/1.png",
+      "bytes": 3053,
+      "dimensions": {
+        "width": 18,
+        "height": 37
+      }
+    },
+    {
+      "id": "items.10.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "10",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/10.png",
+      "bytes": 3009,
+      "dimensions": {
+        "width": 22,
+        "height": 19
+      }
+    },
+    {
+      "id": "items.11.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "11",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/11.png",
+      "bytes": 2962,
+      "dimensions": {
+        "width": 19,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.12.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "12",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/12.png",
+      "bytes": 3028,
+      "dimensions": {
+        "width": 11,
+        "height": 67
+      }
+    },
+    {
+      "id": "items.13.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "13",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/13.png",
+      "bytes": 3118,
+      "dimensions": {
+        "width": 18,
+        "height": 32
+      }
+    },
+    {
+      "id": "items.14.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "14",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/14.png",
+      "bytes": 3109,
+      "dimensions": {
+        "width": 20,
+        "height": 32
+      }
+    },
+    {
+      "id": "items.15.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "15",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/15.png",
+      "bytes": 3001,
+      "dimensions": {
+        "width": 14,
+        "height": 25
+      }
+    },
+    {
+      "id": "items.16.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "16",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/16.png",
+      "bytes": 2973,
+      "dimensions": {
+        "width": 11,
+        "height": 20
+      }
+    },
+    {
+      "id": "items.17.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "17",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/17.png",
+      "bytes": 3125,
+      "dimensions": {
+        "width": 29,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.18.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "18",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/18.png",
+      "bytes": 3265,
+      "dimensions": {
+        "width": 47,
+        "height": 28
+      }
+    },
+    {
+      "id": "items.19.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "19",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/19.png",
+      "bytes": 3222,
+      "dimensions": {
+        "width": 34,
+        "height": 32
+      }
+    },
+    {
+      "id": "items.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/2.png",
+      "bytes": 2962,
+      "dimensions": {
+        "width": 17,
+        "height": 16
+      }
+    },
+    {
+      "id": "items.20.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "20",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/20.png",
+      "bytes": 3006,
+      "dimensions": {
+        "width": 15,
+        "height": 26
+      }
+    },
+    {
+      "id": "items.21.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "21",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/21.png",
+      "bytes": 3008,
+      "dimensions": {
+        "width": 16,
+        "height": 29
+      }
+    },
+    {
+      "id": "items.22.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "22",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/22.png",
+      "bytes": 2946,
+      "dimensions": {
+        "width": 25,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.23.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "23",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/23.png",
+      "bytes": 2945,
+      "dimensions": {
+        "width": 25,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.24.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "24",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/24.png",
+      "bytes": 2889,
+      "dimensions": {
+        "width": 9,
+        "height": 37
+      }
+    },
+    {
+      "id": "items.25.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "25",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/25.png",
+      "bytes": 2873,
+      "dimensions": {
+        "width": 7,
+        "height": 15
+      }
+    },
+    {
+      "id": "items.26.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "26",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/26.png",
+      "bytes": 3015,
+      "dimensions": {
+        "width": 17,
+        "height": 26
+      }
+    },
+    {
+      "id": "items.27.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "27",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/27.png",
+      "bytes": 3037,
+      "dimensions": {
+        "width": 17,
+        "height": 26
+      }
+    },
+    {
+      "id": "items.28.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "28",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/28.png",
+      "bytes": 2940,
+      "dimensions": {
+        "width": 13,
+        "height": 15
+      }
+    },
+    {
+      "id": "items.29.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "29",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/29.png",
+      "bytes": 2949,
+      "dimensions": {
+        "width": 13,
+        "height": 15
+      }
+    },
+    {
+      "id": "items.3.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/3.png",
+      "bytes": 2925,
+      "dimensions": {
+        "width": 17,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.30.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "30",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/30.png",
+      "bytes": 2925,
+      "dimensions": {
+        "width": 13,
+        "height": 13
+      }
+    },
+    {
+      "id": "items.31.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "31",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/31.png",
+      "bytes": 2951,
+      "dimensions": {
+        "width": 13,
+        "height": 13
+      }
+    },
+    {
+      "id": "items.32.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "32",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/32.png",
+      "bytes": 3016,
+      "dimensions": {
+        "width": 19,
+        "height": 19
+      }
+    },
+    {
+      "id": "items.33.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "33",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/33.png",
+      "bytes": 2990,
+      "dimensions": {
+        "width": 19,
+        "height": 19
+      }
+    },
+    {
+      "id": "items.34.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "34",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/34.png",
+      "bytes": 3170,
+      "dimensions": {
+        "width": 29,
+        "height": 22
+      }
+    },
+    {
+      "id": "items.35.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "35",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/35.png",
+      "bytes": 3160,
+      "dimensions": {
+        "width": 29,
+        "height": 22
+      }
+    },
+    {
+      "id": "items.37.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "37",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/37.png",
+      "bytes": 3076,
+      "dimensions": {
+        "width": 21,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.38.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "38",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/38.png",
+      "bytes": 3106,
+      "dimensions": {
+        "width": 21,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.39.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "39",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/39.png",
+      "bytes": 2953,
+      "dimensions": {
+        "width": 16,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.4.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/4.png",
+      "bytes": 3113,
+      "dimensions": {
+        "width": 24,
+        "height": 22
+      }
+    },
+    {
+      "id": "items.40.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "40",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/40.png",
+      "bytes": 2970,
+      "dimensions": {
+        "width": 16,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.41.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "41",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/41.png",
+      "bytes": 2916,
+      "dimensions": {
+        "width": 19,
+        "height": 16
+      }
+    },
+    {
+      "id": "items.42.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "42",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/42.png",
+      "bytes": 2942,
+      "dimensions": {
+        "width": 19,
+        "height": 16
+      }
+    },
+    {
+      "id": "items.43.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "43",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/43.png",
+      "bytes": 3480,
+      "dimensions": {
+        "width": 36,
+        "height": 34
+      }
+    },
+    {
+      "id": "items.44.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "44",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/44.png",
+      "bytes": 3502,
+      "dimensions": {
+        "width": 36,
+        "height": 34
+      }
+    },
+    {
+      "id": "items.45.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "45",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/45.png",
+      "bytes": 3249,
+      "dimensions": {
+        "width": 35,
+        "height": 39
+      }
+    },
+    {
+      "id": "items.46.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "46",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/46.png",
+      "bytes": 3245,
+      "dimensions": {
+        "width": 35,
+        "height": 39
+      }
+    },
+    {
+      "id": "items.47.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "47",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/47.png",
+      "bytes": 3077,
+      "dimensions": {
+        "width": 28,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.48.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "48",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/48.png",
+      "bytes": 3104,
+      "dimensions": {
+        "width": 28,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.49.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "49",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/49.png",
+      "bytes": 3034,
+      "dimensions": {
+        "width": 23,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.5.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/5.png",
+      "bytes": 3029,
+      "dimensions": {
+        "width": 39,
+        "height": 14
+      }
+    },
+    {
+      "id": "items.50.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "50",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/50.png",
+      "bytes": 3067,
+      "dimensions": {
+        "width": 23,
+        "height": 21
+      }
+    },
+    {
+      "id": "items.51.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "51",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/51.png",
+      "bytes": 2913,
+      "dimensions": {
+        "width": 13,
+        "height": 13
+      }
+    },
+    {
+      "id": "items.52.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "52",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/52.png",
+      "bytes": 2933,
+      "dimensions": {
+        "width": 13,
+        "height": 13
+      }
+    },
+    {
+      "id": "items.53.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "53",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/53.png",
+      "bytes": 2981,
+      "dimensions": {
+        "width": 22,
+        "height": 20
+      }
+    },
+    {
+      "id": "items.54.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "54",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/54.png",
+      "bytes": 3005,
+      "dimensions": {
+        "width": 22,
+        "height": 20
+      }
+    },
+    {
+      "id": "items.55.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "55",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/55.png",
+      "bytes": 3068,
+      "dimensions": {
+        "width": 28,
+        "height": 25
+      }
+    },
+    {
+      "id": "items.56.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "56",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/56.png",
+      "bytes": 3067,
+      "dimensions": {
+        "width": 28,
+        "height": 25
+      }
+    },
+    {
+      "id": "items.57.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "57",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/57.png",
+      "bytes": 3178,
+      "dimensions": {
+        "width": 38,
+        "height": 29
+      }
+    },
+    {
+      "id": "items.58.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "58",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/58.png",
+      "bytes": 3242,
+      "dimensions": {
+        "width": 38,
+        "height": 29
+      }
+    },
+    {
+      "id": "items.6.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/6.png",
+      "bytes": 3050,
+      "dimensions": {
+        "width": 18,
+        "height": 37
+      }
+    },
+    {
+      "id": "items.7.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/7.png",
+      "bytes": 2957,
+      "dimensions": {
+        "width": 14,
+        "height": 15
+      }
+    },
+    {
+      "id": "items.8.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/8.png",
+      "bytes": 3098,
+      "dimensions": {
+        "width": 28,
+        "height": 25
+      }
+    },
+    {
+      "id": "items.9.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/9.png",
+      "bytes": 2949,
+      "dimensions": {
+        "width": 17,
+        "height": 15
+      }
+    },
+    {
+      "id": "items.chest.preview.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "chest",
+        "cover-candidate",
+        "image",
+        "items",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/items/chest-preview.gif",
+      "bytes": 1883,
+      "dimensions": {
+        "width": 98,
+        "height": 79
+      }
+    },
+    {
+      "id": "items.chest.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "chest",
+        "image",
+        "items",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/items/chest.png",
+      "bytes": 3704,
+      "dimensions": {
+        "width": 240,
+        "height": 36
+      }
+    },
+    {
+      "id": "items.item.png",
+      "kind": "image",
+      "category": "item",
+      "role": "collectible-or-prop",
+      "tags": [
+        "collectible-or-prop",
+        "image",
+        "item",
+        "items"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/items/item.png",
+      "bytes": 6681,
+      "dimensions": {
+        "width": 603,
+        "height": 134
+      }
+    },
+    {
+      "id": "items.monster.drops.png",
+      "kind": "image",
+      "category": "enemy",
+      "role": "enemy-sprite",
+      "tags": [
+        "drops",
+        "enemy",
+        "enemy-sprite",
+        "image",
+        "items",
+        "monster"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/items/monster-drops.png",
+      "bytes": 12628,
+      "dimensions": {
+        "width": 579,
+        "height": 108
+      }
+    },
+    {
+      "id": "monsters.bat.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "bat",
+        "image",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/bat-1.png",
+      "bytes": 7915,
+      "dimensions": {
+        "width": 357,
+        "height": 114
+      }
+    },
+    {
+      "id": "monsters.bat.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "bat",
+        "image",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/bat-2.png",
+      "bytes": 7848,
+      "dimensions": {
+        "width": 357,
+        "height": 114
+      }
+    },
+    {
+      "id": "monsters.dragon.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "dragon",
+        "image",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/dragon-1.png",
+      "bytes": 12435,
+      "dimensions": {
+        "width": 392,
+        "height": 260
+      }
+    },
+    {
+      "id": "monsters.dragon.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "dragon",
+        "image",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/dragon-2.png",
+      "bytes": 13562,
+      "dimensions": {
+        "width": 392,
+        "height": 260
+      }
+    },
+    {
+      "id": "monsters.gif.preview.turtle.death.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "death",
+        "gif",
+        "image",
+        "monsters",
+        "preview",
+        "turtle"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/turtle-death.gif",
+      "bytes": 3203,
+      "dimensions": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "id": "monsters.gif.preview.turtle.idle.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "gif",
+        "idle",
+        "image",
+        "monsters",
+        "preview",
+        "turtle"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/turtle-idle.gif",
+      "bytes": 1827,
+      "dimensions": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "id": "monsters.gif.preview.turtle.walk.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "gif",
+        "image",
+        "monsters",
+        "preview",
+        "turtle",
+        "walk"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/turtle-walk.gif",
+      "bytes": 2761,
+      "dimensions": {
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "id": "monsters.gif.preview.tyrannosaurus.attack.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "attack",
+        "cover-candidate",
+        "gif",
+        "image",
+        "monsters",
+        "preview",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/tyrannosaurus-attack.gif",
+      "bytes": 6557,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "monsters.gif.preview.tyrannosaurus.death.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "death",
+        "gif",
+        "image",
+        "monsters",
+        "preview",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/tyrannosaurus-death.gif",
+      "bytes": 3748,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "monsters.gif.preview.tyrannosaurus.hit.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "gif",
+        "hit",
+        "image",
+        "monsters",
+        "preview",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/tyrannosaurus-hit.gif",
+      "bytes": 3164,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "monsters.gif.preview.tyrannosaurus.idle.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "gif",
+        "idle",
+        "image",
+        "monsters",
+        "preview",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/tyrannosaurus-idle.gif",
+      "bytes": 5813,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "monsters.gif.preview.tyrannosaurus.walk.gif",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "gif",
+        "image",
+        "monsters",
+        "preview",
+        "tyrannosaurus",
+        "walk"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/gif-preview/tyrannosaurus-walk.gif",
+      "bytes": 7849,
+      "dimensions": {
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "monsters.insect.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "insect",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/insect-1.png",
+      "bytes": 8505,
+      "dimensions": {
+        "width": 390,
+        "height": 138
+      }
+    },
+    {
+      "id": "monsters.insect.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "insect",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/insect-2.png",
+      "bytes": 8548,
+      "dimensions": {
+        "width": 390,
+        "height": 138
+      }
+    },
+    {
+      "id": "monsters.lizard.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "lizard",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/lizard-1.png",
+      "bytes": 11070,
+      "dimensions": {
+        "width": 630,
+        "height": 204
+      }
+    },
+    {
+      "id": "monsters.lizard.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "lizard",
+        "monsters",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/lizard-2.png",
+      "bytes": 11330,
+      "dimensions": {
+        "width": 630,
+        "height": 204
+      }
+    },
+    {
+      "id": "monsters.mini.tyrannosaurus.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "mini",
+        "monsters",
+        "sprite",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/mini-tyrannosaurus-1.png",
+      "bytes": 12643,
+      "dimensions": {
+        "width": 480,
+        "height": 248
+      }
+    },
+    {
+      "id": "monsters.mini.tyrannosaurus.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "mini",
+        "monsters",
+        "sprite",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/mini-tyrannosaurus-2.png",
+      "bytes": 13471,
+      "dimensions": {
+        "width": 480,
+        "height": 248
+      }
+    },
+    {
+      "id": "monsters.plant.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "plant",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/plant-1.png",
+      "bytes": 20319,
+      "dimensions": {
+        "width": 810,
+        "height": 340
+      }
+    },
+    {
+      "id": "monsters.plant.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "plant",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/plant-2.png",
+      "bytes": 17755,
+      "dimensions": {
+        "width": 810,
+        "height": 340
+      }
+    },
+    {
+      "id": "monsters.pterodactyl.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "pterodactyl",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/pterodactyl-1.png",
+      "bytes": 18576,
+      "dimensions": {
+        "width": 504,
+        "height": 452
+      }
+    },
+    {
+      "id": "monsters.pterodactyl.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "pterodactyl",
+        "sprite"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/pterodactyl-2.png",
+      "bytes": 20107,
+      "dimensions": {
+        "width": 504,
+        "height": 452
+      }
+    },
+    {
+      "id": "monsters.turtle.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "sprite",
+        "turtle"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/turtle-1.png",
+      "bytes": 8100,
+      "dimensions": {
+        "width": 360,
+        "height": 152
+      }
+    },
+    {
+      "id": "monsters.turtle.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "sprite",
+        "turtle"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/turtle-2.png",
+      "bytes": 8184,
+      "dimensions": {
+        "width": 360,
+        "height": 152
+      }
+    },
+    {
+      "id": "monsters.tyrannosaurus.1.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "sprite",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/tyrannosaurus-1.png",
+      "bytes": 28393,
+      "dimensions": {
+        "width": 906,
+        "height": 420
+      }
+    },
+    {
+      "id": "monsters.tyrannosaurus.2.png",
+      "kind": "image",
+      "category": "sprite",
+      "role": "sprite",
+      "tags": [
+        "image",
+        "monsters",
+        "sprite",
+        "tyrannosaurus"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "actors",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/monsters/tyrannosaurus-2.png",
+      "bytes": 29110,
+      "dimensions": {
+        "width": 906,
+        "height": 420
+      }
+    },
+    {
+      "id": "music.theme.1.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-1.ogg",
+      "bytes": 975409
+    },
+    {
+      "id": "music.theme.2.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-2.ogg",
+      "bytes": 1196475
+    },
+    {
+      "id": "music.theme.3.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-3.ogg",
+      "bytes": 676636
+    },
+    {
+      "id": "music.theme.4.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-4.ogg",
+      "bytes": 550807
+    },
+    {
+      "id": "music.theme.5.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-5.ogg",
+      "bytes": 792981
+    },
+    {
+      "id": "music.theme.6.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-6.ogg",
+      "bytes": 1702505
+    },
+    {
+      "id": "music.theme.7.ogg",
+      "kind": "audio",
+      "category": "music",
+      "role": "music-track",
+      "tags": [
+        "audio",
+        "music",
+        "music-track",
+        "theme"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/music/theme-7.ogg",
+      "bytes": 1303959
+    },
+    {
+      "id": "preview.part.1.png",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "image",
+        "part",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/preview-part-1.png",
+      "bytes": 78471,
+      "dimensions": {
+        "width": 732,
+        "height": 509
+      }
+    },
+    {
+      "id": "preview.part.2.png",
+      "kind": "image",
+      "category": "preview",
+      "role": "cover-candidate",
+      "tags": [
+        "cover-candidate",
+        "image",
+        "part",
+        "preview"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/preview-part-2.png",
+      "bytes": 75412,
+      "dimensions": {
+        "width": 732,
+        "height": 509
+      }
+    },
+    {
+      "id": "readme.md",
+      "kind": "document",
+      "category": "documentation",
+      "role": "notes",
+      "tags": [
+        "document",
+        "documentation",
+        "notes",
+        "readme"
+      ],
+      "rules": {
+        "usableInRuntime": false,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/README.md",
+      "bytes": 332
+    },
+    {
+      "id": "sound.dinosaur.1.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "dinosaur",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/dinosaur-1.wav",
+      "bytes": 232008
+    },
+    {
+      "id": "sound.dinosaur.2.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "dinosaur",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/dinosaur-2.wav",
+      "bytes": 80180
+    },
+    {
+      "id": "sound.dinosaur.3.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "dinosaur",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/dinosaur-3.wav",
+      "bytes": 135876
+    },
+    {
+      "id": "sound.dinosaur.4.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "dinosaur",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/dinosaur-4.wav",
+      "bytes": 94384
+    },
+    {
+      "id": "sound.dinosaur.5.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "dinosaur",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/dinosaur-5.wav",
+      "bytes": 40364
+    },
+    {
+      "id": "sound.hit.1.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "hit",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/hit-1.wav",
+      "bytes": 46088
+    },
+    {
+      "id": "sound.hit.2.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "hit",
+        "sound",
+        "sound-effect"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/hit-2.wav",
+      "bytes": 56880
+    },
+    {
+      "id": "sound.wood.1.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "sound",
+        "sound-effect",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/wood-1.wav",
+      "bytes": 42800
+    },
+    {
+      "id": "sound.wood.2.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "sound",
+        "sound-effect",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/wood-2.wav",
+      "bytes": 39728
+    },
+    {
+      "id": "sound.wood.3.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "sound",
+        "sound-effect",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/wood-3.wav",
+      "bytes": 44720
+    },
+    {
+      "id": "sound.wood.4.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "sound",
+        "sound-effect",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/wood-4.wav",
+      "bytes": 66180
+    },
+    {
+      "id": "sound.wood.5.wav",
+      "kind": "audio",
+      "category": "sound",
+      "role": "sound-effect",
+      "tags": [
+        "audio",
+        "sound",
+        "sound-effect",
+        "wood"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "none",
+        "animated": true,
+        "installable": true
+      },
+      "path": "assets/sound/wood-5.wav",
+      "bytes": 58824
+    },
+    {
+      "id": "title.font.png",
+      "kind": "image",
+      "category": "ui",
+      "role": "ui-element",
+      "tags": [
+        "font",
+        "image",
+        "title",
+        "ui",
+        "ui-element"
+      ],
+      "rules": {
+        "usableInRuntime": true,
+        "usableInEditor": true,
+        "collision": "none",
+        "renderLayer": "hud",
+        "animated": false,
+        "installable": true
+      },
+      "path": "assets/title-font.png",
+      "bytes": 8736,
+      "dimensions": {
+        "width": 544,
+        "height": 129
+      }
+    }
+  ]
+}

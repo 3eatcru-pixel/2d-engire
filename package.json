@@ -1,0 +1,28 @@
+{
+  "name": "beatcru-engine",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Retro 2D game engine inspired by SNES, Mega Drive, GBA, and 90s arcades.",
+  "workspaces": [
+    "apps/*",
+    "asset-packs/*",
+    "engine/*"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "npm run build && npm run test",
+    "benchmark": "npm run build && node scripts/benchmark.mjs",
+    "assets:generate": "node scripts/assets/generate-asset-packages.mjs",
+    "assets:validate": "node scripts/assets/validate-asset-packages.mjs",
+    "assets:install": "node scripts/assets/install-asset-pack.mjs",
+    "launcher:sync-assets": "node scripts/assets/sync-launcher-assets.mjs",
+    "lint:architecture": "node scripts/check-architecture.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

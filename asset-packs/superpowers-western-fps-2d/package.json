@@ -1,0 +1,20 @@
+{
+  "name": "@beatcru-assets/superpowers-western-fps-2d",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Superpowers Western Fps 2d Asset Pack packaged for BeatCru Engine.",
+  "license": "CC0-1.0",
+  "files": [
+    "assets",
+    "manifest.json",
+    "README.md"
+  ],
+  "exports": {
+    "./manifest": "./manifest.json"
+  },
+  "beatcru": {
+    "assetPack": true,
+    "manifest": "manifest.json"
+  }
+}
